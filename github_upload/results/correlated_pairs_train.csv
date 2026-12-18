@@ -1,0 +1,362 @@
+level_0,level_1,rho,abs_rho
+Curricular units 1st sem (enrolled),Curricular units 2nd sem (enrolled),0.9596944051788564,0.9596944051788564
+Curricular units 1st sem (credited),Curricular units 2nd sem (credited),0.9108904796382944,0.9108904796382944
+Curricular units 1st sem (approved),Curricular units 2nd sem (approved),0.8873661057165801,0.8873661057165801
+Curricular units 1st sem (grade),Curricular units 2nd sem (grade),0.7578262593032791,0.7578262593032791
+Curricular units 1st sem (enrolled),Curricular units 1st sem (approved),0.7061971700597103,0.7061971700597103
+Curricular units 1st sem (evaluations),Curricular units 2nd sem (evaluations),0.6957374362331976,0.6957374362331976
+Curricular units 1st sem (approved),Curricular units 2nd sem (enrolled),0.6949934594030763,0.6949934594030763
+Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),0.6945132206176433,0.6945132206176433
+Curricular units 2nd sem (enrolled),Curricular units 2nd sem (approved),0.6707319676773242,0.6707319676773242
+Curricular units 1st sem (approved),Curricular units 2nd sem (grade),0.6598913242626088,0.6598913242626088
+Curricular units 1st sem (enrolled),Curricular units 2nd sem (approved),0.6500637398137685,0.6500637398137685
+Curricular units 1st sem (approved),Curricular units 1st sem (grade),0.6418565141428464,0.6418565141428464
+Curricular units 1st sem (grade),Curricular units 2nd sem (approved),0.6322825832853547,0.6322825832853547
+Previous qualification (grade),Admission grade,0.5857948527031163,0.5857948527031163
+Curricular units 1st sem (enrolled),Curricular units 2nd sem (credited),0.4354752595374409,0.4354752595374409
+Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),0.4337639288394332,0.4337639288394332
+Curricular units 1st sem (enrolled),Curricular units 2nd sem (evaluations),0.4216193873609161,0.4216193873609161
+Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),0.41818525548054253,0.41818525548054253
+Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),0.41427818376034214,0.41427818376034214
+Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),0.40546042533875515,0.40546042533875515
+Curricular units 1st sem (evaluations),Curricular units 2nd sem (enrolled),0.37854552153618903,0.37854552153618903
+Curricular units 1st sem (grade),Curricular units 2nd sem (enrolled),0.3710343731851508,0.3710343731851508
+Curricular units 1st sem (approved),Curricular units 2nd sem (credited),0.36974434536018286,0.36974434536018286
+Curricular units 1st sem (without evaluations),Curricular units 2nd sem (without evaluations),0.36895015687435995,0.36895015687435995
+Curricular units 1st sem (credited),Curricular units 2nd sem (enrolled),0.36506491296596916,0.36506491296596916
+Curricular units 1st sem (enrolled),Curricular units 1st sem (grade),0.36503071734583126,0.36503071734583126
+Curricular units 1st sem (credited),Curricular units 1st sem (approved),0.3644831594394797,0.3644831594394797
+Curricular units 2nd sem (enrolled),Curricular units 2nd sem (grade),0.3584886925174191,0.3584886925174191
+Curricular units 1st sem (approved),Curricular units 2nd sem (evaluations),0.35703181172441883,0.35703181172441883
+Curricular units 1st sem (credited),Curricular units 1st sem (evaluations),0.35643189052774976,0.35643189052774976
+Application order,Age at enrollment,-0.3564077012351195,0.3564077012351195
+Curricular units 1st sem (evaluations),Curricular units 2nd sem (credited),0.35381657342571576,0.35381657342571576
+Curricular units 1st sem (enrolled),Curricular units 2nd sem (grade),0.346846575748617,0.346846575748617
+Curricular units 2nd sem (credited),Curricular units 2nd sem (evaluations),0.3287059310244985,0.3287059310244985
+Curricular units 2nd sem (credited),Curricular units 2nd sem (approved),0.3180336839920803,0.3180336839920803
+Curricular units 1st sem (credited),Curricular units 2nd sem (evaluations),0.3178286129591957,0.3178286129591957
+Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),0.2954336882145802,0.2954336882145802
+Age at enrollment,Curricular units 2nd sem (credited),0.293783750527233,0.293783750527233
+Age at enrollment,Curricular units 1st sem (credited),0.29355472818002265,0.29355472818002265
+Curricular units 1st sem (credited),Curricular units 2nd sem (approved),0.2845180415735899,0.2845180415735899
+Unemployment rate,GDP,-0.28370688643031333,0.28370688643031333
+Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),0.2667623353733493,0.2667623353733493
+Curricular units 1st sem (evaluations),Curricular units 2nd sem (approved),0.2518161617799925,0.2518161617799925
+Application order,Curricular units 1st sem (credited),-0.20602033918385187,0.20602033918385187
+Curricular units 1st sem (evaluations),Curricular units 1st sem (without evaluations),0.20537636478497592,0.20537636478497592
+Application order,Curricular units 2nd sem (credited),-0.2032946190123457,0.2032946190123457
+Age at enrollment,Curricular units 2nd sem (grade),-0.2026576493012842,0.2026576493012842
+Age at enrollment,Curricular units 1st sem (grade),-0.2023240159215958,0.2023240159215958
+Admission grade,Curricular units 1st sem (grade),0.1901517222064919,0.1901517222064919
+Age at enrollment,Curricular units 2nd sem (approved),-0.19001740706272954,0.19001740706272954
+Curricular units 1st sem (without evaluations),GDP,-0.18410722144203875,0.18410722144203875
+Curricular units 1st sem (grade),Curricular units 2nd sem (evaluations),0.1804182860942143,0.1804182860942143
+Age at enrollment,Curricular units 1st sem (evaluations),0.17619948073556171,0.17619948073556171
+Admission grade,Curricular units 2nd sem (grade),0.1747753757613101,0.1747753757613101
+Curricular units 2nd sem (evaluations),Curricular units 2nd sem (grade),0.17030397863120958,0.17030397863120958
+Age at enrollment,Curricular units 1st sem (approved),-0.1658365696748584,0.1658365696748584
+Previous qualification (grade),Curricular units 1st sem (grade),0.15935372445455193,0.15935372445455193
+Curricular units 2nd sem (evaluations),Curricular units 2nd sem (without evaluations),0.1463425013046292,0.1463425013046292
+Curricular units 1st sem (evaluations),Curricular units 2nd sem (without evaluations),0.1447267161236502,0.1447267161236502
+Curricular units 2nd sem (enrolled),Unemployment rate,0.14366119400813937,0.14366119400813937
+Previous qualification (grade),Age at enrollment,-0.14349157456677533,0.14349157456677533
+Curricular units 1st sem (evaluations),Curricular units 1st sem (grade),0.1307464725282449,0.1307464725282449
+Previous qualification (grade),Curricular units 2nd sem (grade),0.12792135106217917,0.12792135106217917
+Admission grade,Curricular units 1st sem (evaluations),-0.11580542378287748,0.11580542378287748
+Curricular units 2nd sem (without evaluations),GDP,-0.1142085694266281,0.1142085694266281
+Application order,Admission grade,-0.11316803396495691,0.11316803396495691
+Curricular units 1st sem (enrolled),Unemployment rate,0.11310561423618197,0.11310561423618197
+Curricular units 1st sem (credited),Curricular units 1st sem (grade),0.11039973531858287,0.11039973531858287
+Application order,Unemployment rate,-0.11002747519848752,0.11002747519848752
+Curricular units 2nd sem (credited),Curricular units 2nd sem (grade),0.10720867805746763,0.10720867805746763
+Curricular units 2nd sem (grade),GDP,0.10698947872952819,0.10698947872952819
+Admission grade,Age at enrollment,-0.10597530478624904,0.10597530478624904
+Curricular units 1st sem (grade),Curricular units 2nd sem (credited),0.10537326067676649,0.10537326067676649
+Application order,Curricular units 2nd sem (approved),0.10148754593706279,0.10148754593706279
+Curricular units 1st sem (evaluations),GDP,-0.10102280651063587,0.10102280651063587
+Age at enrollment,Curricular units 2nd sem (without evaluations),0.09859297869362428,0.09859297869362428
+Inflation rate,GDP,-0.09771844188336148,0.09771844188336148
+Curricular units 1st sem (evaluations),Curricular units 2nd sem (grade),0.09745395186447599,0.09745395186447599
+Curricular units 1st sem (credited),Curricular units 2nd sem (grade),0.09470392930584914,0.09470392930584914
+Curricular units 1st sem (approved),Curricular units 2nd sem (without evaluations),-0.09387812278764923,0.09387812278764923
+Previous qualification (grade),Curricular units 1st sem (evaluations),-0.093344111621612,0.093344111621612
+Curricular units 1st sem (credited),Curricular units 1st sem (without evaluations),0.09331652420740333,0.09331652420740333
+Curricular units 1st sem (grade),GDP,0.09097410123722252,0.09097410123722252
+Admission grade,Curricular units 2nd sem (evaluations),-0.08858868638780142,0.08858868638780142
+Application order,Curricular units 1st sem (evaluations),-0.08815375680765235,0.08815375680765235
+Admission grade,Curricular units 2nd sem (approved),0.08726209809837229,0.08726209809837229
+Curricular units 2nd sem (approved),Curricular units 2nd sem (without evaluations),-0.08649526690478143,0.08649526690478143
+Age at enrollment,Curricular units 2nd sem (evaluations),0.08570948308980823,0.08570948308980823
+Admission grade,Curricular units 1st sem (approved),0.08475249465185859,0.08475249465185859
+Curricular units 1st sem (without evaluations),Curricular units 2nd sem (evaluations),0.0843138971872496,0.0843138971872496
+Previous qualification (grade),Curricular units 2nd sem (evaluations),-0.08207250957393042,0.08207250957393042
+Curricular units 1st sem (approved),Curricular units 1st sem (without evaluations),-0.08173202835648728,0.08173202835648728
+Curricular units 2nd sem (approved),Unemployment rate,0.0811654418872554,0.0811654418872554
+Curricular units 1st sem (approved),Unemployment rate,0.08074088638713904,0.08074088638713904
+Application order,Curricular units 1st sem (approved),0.07959154591983998,0.07959154591983998
+Previous qualification (grade),GDP,-0.07823020721679186,0.07823020721679186
+Application order,Curricular units 2nd sem (enrolled),0.0752383988007529,0.0752383988007529
+Previous qualification (grade),Curricular units 1st sem (approved),0.07303741826929622,0.07303741826929622
+Curricular units 1st sem (evaluations),Unemployment rate,0.07045043127934635,0.07045043127934635
+Application order,Previous qualification (grade),-0.06976493407219224,0.06976493407219224
+Curricular units 2nd sem (evaluations),Unemployment rate,0.06951088423133123,0.06951088423133123
+Admission grade,Curricular units 2nd sem (credited),0.06819883368074091,0.06819883368074091
+Application order,Curricular units 1st sem (grade),0.06785519627559078,0.06785519627559078
+Curricular units 1st sem (without evaluations),Curricular units 2nd sem (approved),-0.0671621255481865,0.0671621255481865
+Admission grade,Curricular units 1st sem (credited),0.06618308414527335,0.06618308414527335
+Curricular units 1st sem (without evaluations),Inflation rate,-0.06405252237727968,0.06405252237727968
+Age at enrollment,GDP,-0.06364171475847652,0.06364171475847652
+Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),-0.06328345884371274,0.06328345884371274
+Unemployment rate,Inflation rate,-0.06324348124303246,0.06324348124303246
+Previous qualification (grade),Curricular units 2nd sem (approved),0.061082037164960155,0.061082037164960155
+Curricular units 2nd sem (credited),Curricular units 2nd sem (without evaluations),0.06075152247427169,0.06075152247427169
+Application order,Curricular units 2nd sem (grade),0.059925757160385625,0.059925757160385625
+Previous qualification (grade),Unemployment rate,0.0597998449428242,0.0597998449428242
+Application order,Curricular units 1st sem (enrolled),0.058091134195847396,0.058091134195847396
+Age at enrollment,Curricular units 1st sem (without evaluations),0.05711474361536247,0.05711474361536247
+Curricular units 1st sem (approved),GDP,0.056056814646565645,0.056056814646565645
+Curricular units 1st sem (without evaluations),Curricular units 2nd sem (enrolled),-0.05501439911407373,0.05501439911407373
+Curricular units 1st sem (grade),Curricular units 2nd sem (without evaluations),-0.05470491751838355,0.05470491751838355
+Curricular units 1st sem (without evaluations),Unemployment rate,-0.053996505921342086,0.053996505921342086
+Curricular units 1st sem (grade),Unemployment rate,0.05352471162817408,0.05352471162817408
+Application order,Curricular units 2nd sem (evaluations),-0.05218769662720278,0.05218769662720278
+Curricular units 2nd sem (grade),Inflation rate,-0.05215111192590248,0.05215111192590248
+Curricular units 2nd sem (grade),Unemployment rate,0.0482111527091043,0.0482111527091043
+Curricular units 2nd sem (without evaluations),Unemployment rate,-0.04647929535324809,0.04647929535324809
+Curricular units 2nd sem (enrolled),Curricular units 2nd sem (without evaluations),-0.045843997456307635,0.045843997456307635
+Admission grade,GDP,-0.04542692560799807,0.04542692560799807
+Application order,Curricular units 1st sem (without evaluations),-0.04437105736834594,0.04437105736834594
+Curricular units 1st sem (grade),Inflation rate,-0.04392593555833664,0.04392593555833664
+Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),0.04357587103744548,0.04357587103744548
+Curricular units 2nd sem (approved),GDP,0.0431829787807359,0.0431829787807359
+Curricular units 1st sem (credited),Curricular units 2nd sem (without evaluations),0.042493748969301505,0.042493748969301505
+Age at enrollment,Curricular units 2nd sem (enrolled),-0.04200808765475705,0.04200808765475705
+Curricular units 1st sem (without evaluations),Curricular units 2nd sem (grade),-0.04122597225324747,0.04122597225324747
+Curricular units 1st sem (enrolled),Curricular units 2nd sem (without evaluations),-0.0410216872322663,0.0410216872322663
+Curricular units 1st sem (enrolled),Curricular units 1st sem (without evaluations),-0.0392735982048342,0.0392735982048342
+Curricular units 1st sem (credited),Unemployment rate,0.038791952150764926,0.038791952150764926
+Application order,GDP,0.03585181024536398,0.03585181024536398
+Curricular units 2nd sem (without evaluations),Inflation rate,-0.034412879664839316,0.034412879664839316
+Admission grade,Curricular units 2nd sem (without evaluations),-0.03354280019537133,0.03354280019537133
+Admission grade,Unemployment rate,0.032600709800874886,0.032600709800874886
+Application order,Curricular units 2nd sem (without evaluations),-0.032154206579686345,0.032154206579686345
+Admission grade,Inflation rate,-0.030490467573674917,0.030490467573674917
+Curricular units 1st sem (evaluations),Inflation rate,-0.027891896044776748,0.027891896044776748
+Curricular units 2nd sem (credited),Unemployment rate,0.027710849052325254,0.027710849052325254
+Age at enrollment,Unemployment rate,0.026791694245912042,0.026791694245912042
+Curricular units 2nd sem (approved),Inflation rate,-0.023958355020126054,0.023958355020126054
+Age at enrollment,Inflation rate,0.023200821442957754,0.023200821442957754
+Application order,Inflation rate,-0.020077634064802063,0.020077634064802063
+Previous qualification (grade),Curricular units 2nd sem (enrolled),0.01953957402465903,0.01953957402465903
+Curricular units 2nd sem (credited),GDP,0.019484916731954134,0.019484916731954134
+Curricular units 2nd sem (enrolled),GDP,0.0193003169902608,0.0193003169902608
+Curricular units 1st sem (enrolled),Inflation rate,0.018952493640389603,0.018952493640389603
+Previous qualification (grade),Inflation rate,0.018648247989360156,0.018648247989360156
+Curricular units 2nd sem (evaluations),Inflation rate,-0.017989639374654903,0.017989639374654903
+Previous qualification (grade),Curricular units 1st sem (enrolled),0.017898605499388272,0.017898605499388272
+Previous qualification (grade),Curricular units 1st sem (without evaluations),0.017073440607874055,0.017073440607874055
+Curricular units 1st sem (enrolled),GDP,0.016572657420213962,0.016572657420213962
+Admission grade,Curricular units 1st sem (enrolled),-0.015477955717703051,0.015477955717703051
+Previous qualification (grade),Curricular units 2nd sem (without evaluations),-0.015453503225505922,0.015453503225505922
+Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),-0.014690588160981392,0.014690588160981392
+Curricular units 1st sem (credited),GDP,0.013315708600824427,0.013315708600824427
+Previous qualification (grade),Curricular units 2nd sem (credited),-0.011679654166796054,0.011679654166796054
+Curricular units 2nd sem (enrolled),Inflation rate,0.010223331065477645,0.010223331065477645
+Curricular units 1st sem (approved),Inflation rate,-0.007907020741705425,0.007907020741705425
+Admission grade,Curricular units 1st sem (without evaluations),-0.007289471987499333,0.007289471987499333
+Admission grade,Curricular units 2nd sem (enrolled),-0.007179352104746749,0.007179352104746749
+Age at enrollment,Curricular units 1st sem (enrolled),-0.006627594372921124,0.006627594372921124
+Curricular units 2nd sem (credited),Inflation rate,0.003771932275477851,0.003771932275477851
+Curricular units 2nd sem (evaluations),GDP,-0.0034124725223566234,0.0034124725223566234
+Previous qualification (grade),Curricular units 1st sem (credited),0.0017766873431225175,0.0017766873431225175
+Curricular units 1st sem (credited),Inflation rate,-0.0005385140504228221,0.0005385140504228221
+Application order,Application order,,
+Previous qualification (grade),Application order,,
+Previous qualification (grade),Previous qualification (grade),,
+Admission grade,Application order,,
+Admission grade,Previous qualification (grade),,
+Admission grade,Admission grade,,
+Age at enrollment,Application order,,
+Age at enrollment,Previous qualification (grade),,
+Age at enrollment,Admission grade,,
+Age at enrollment,Age at enrollment,,
+Curricular units 1st sem (credited),Application order,,
+Curricular units 1st sem (credited),Previous qualification (grade),,
+Curricular units 1st sem (credited),Admission grade,,
+Curricular units 1st sem (credited),Age at enrollment,,
+Curricular units 1st sem (credited),Curricular units 1st sem (credited),,
+Curricular units 1st sem (enrolled),Application order,,
+Curricular units 1st sem (enrolled),Previous qualification (grade),,
+Curricular units 1st sem (enrolled),Admission grade,,
+Curricular units 1st sem (enrolled),Age at enrollment,,
+Curricular units 1st sem (enrolled),Curricular units 1st sem (credited),,
+Curricular units 1st sem (enrolled),Curricular units 1st sem (enrolled),,
+Curricular units 1st sem (evaluations),Application order,,
+Curricular units 1st sem (evaluations),Previous qualification (grade),,
+Curricular units 1st sem (evaluations),Admission grade,,
+Curricular units 1st sem (evaluations),Age at enrollment,,
+Curricular units 1st sem (evaluations),Curricular units 1st sem (credited),,
+Curricular units 1st sem (evaluations),Curricular units 1st sem (enrolled),,
+Curricular units 1st sem (evaluations),Curricular units 1st sem (evaluations),,
+Curricular units 1st sem (approved),Application order,,
+Curricular units 1st sem (approved),Previous qualification (grade),,
+Curricular units 1st sem (approved),Admission grade,,
+Curricular units 1st sem (approved),Age at enrollment,,
+Curricular units 1st sem (approved),Curricular units 1st sem (credited),,
+Curricular units 1st sem (approved),Curricular units 1st sem (enrolled),,
+Curricular units 1st sem (approved),Curricular units 1st sem (evaluations),,
+Curricular units 1st sem (approved),Curricular units 1st sem (approved),,
+Curricular units 1st sem (grade),Application order,,
+Curricular units 1st sem (grade),Previous qualification (grade),,
+Curricular units 1st sem (grade),Admission grade,,
+Curricular units 1st sem (grade),Age at enrollment,,
+Curricular units 1st sem (grade),Curricular units 1st sem (credited),,
+Curricular units 1st sem (grade),Curricular units 1st sem (enrolled),,
+Curricular units 1st sem (grade),Curricular units 1st sem (evaluations),,
+Curricular units 1st sem (grade),Curricular units 1st sem (approved),,
+Curricular units 1st sem (grade),Curricular units 1st sem (grade),,
+Curricular units 1st sem (without evaluations),Application order,,
+Curricular units 1st sem (without evaluations),Previous qualification (grade),,
+Curricular units 1st sem (without evaluations),Admission grade,,
+Curricular units 1st sem (without evaluations),Age at enrollment,,
+Curricular units 1st sem (without evaluations),Curricular units 1st sem (credited),,
+Curricular units 1st sem (without evaluations),Curricular units 1st sem (enrolled),,
+Curricular units 1st sem (without evaluations),Curricular units 1st sem (evaluations),,
+Curricular units 1st sem (without evaluations),Curricular units 1st sem (approved),,
+Curricular units 1st sem (without evaluations),Curricular units 1st sem (grade),,
+Curricular units 1st sem (without evaluations),Curricular units 1st sem (without evaluations),,
+Curricular units 2nd sem (credited),Application order,,
+Curricular units 2nd sem (credited),Previous qualification (grade),,
+Curricular units 2nd sem (credited),Admission grade,,
+Curricular units 2nd sem (credited),Age at enrollment,,
+Curricular units 2nd sem (credited),Curricular units 1st sem (credited),,
+Curricular units 2nd sem (credited),Curricular units 1st sem (enrolled),,
+Curricular units 2nd sem (credited),Curricular units 1st sem (evaluations),,
+Curricular units 2nd sem (credited),Curricular units 1st sem (approved),,
+Curricular units 2nd sem (credited),Curricular units 1st sem (grade),,
+Curricular units 2nd sem (credited),Curricular units 1st sem (without evaluations),,
+Curricular units 2nd sem (credited),Curricular units 2nd sem (credited),,
+Curricular units 2nd sem (enrolled),Application order,,
+Curricular units 2nd sem (enrolled),Previous qualification (grade),,
+Curricular units 2nd sem (enrolled),Admission grade,,
+Curricular units 2nd sem (enrolled),Age at enrollment,,
+Curricular units 2nd sem (enrolled),Curricular units 1st sem (credited),,
+Curricular units 2nd sem (enrolled),Curricular units 1st sem (enrolled),,
+Curricular units 2nd sem (enrolled),Curricular units 1st sem (evaluations),,
+Curricular units 2nd sem (enrolled),Curricular units 1st sem (approved),,
+Curricular units 2nd sem (enrolled),Curricular units 1st sem (grade),,
+Curricular units 2nd sem (enrolled),Curricular units 1st sem (without evaluations),,
+Curricular units 2nd sem (enrolled),Curricular units 2nd sem (credited),,
+Curricular units 2nd sem (enrolled),Curricular units 2nd sem (enrolled),,
+Curricular units 2nd sem (evaluations),Application order,,
+Curricular units 2nd sem (evaluations),Previous qualification (grade),,
+Curricular units 2nd sem (evaluations),Admission grade,,
+Curricular units 2nd sem (evaluations),Age at enrollment,,
+Curricular units 2nd sem (evaluations),Curricular units 1st sem (credited),,
+Curricular units 2nd sem (evaluations),Curricular units 1st sem (enrolled),,
+Curricular units 2nd sem (evaluations),Curricular units 1st sem (evaluations),,
+Curricular units 2nd sem (evaluations),Curricular units 1st sem (approved),,
+Curricular units 2nd sem (evaluations),Curricular units 1st sem (grade),,
+Curricular units 2nd sem (evaluations),Curricular units 1st sem (without evaluations),,
+Curricular units 2nd sem (evaluations),Curricular units 2nd sem (credited),,
+Curricular units 2nd sem (evaluations),Curricular units 2nd sem (enrolled),,
+Curricular units 2nd sem (evaluations),Curricular units 2nd sem (evaluations),,
+Curricular units 2nd sem (approved),Application order,,
+Curricular units 2nd sem (approved),Previous qualification (grade),,
+Curricular units 2nd sem (approved),Admission grade,,
+Curricular units 2nd sem (approved),Age at enrollment,,
+Curricular units 2nd sem (approved),Curricular units 1st sem (credited),,
+Curricular units 2nd sem (approved),Curricular units 1st sem (enrolled),,
+Curricular units 2nd sem (approved),Curricular units 1st sem (evaluations),,
+Curricular units 2nd sem (approved),Curricular units 1st sem (approved),,
+Curricular units 2nd sem (approved),Curricular units 1st sem (grade),,
+Curricular units 2nd sem (approved),Curricular units 1st sem (without evaluations),,
+Curricular units 2nd sem (approved),Curricular units 2nd sem (credited),,
+Curricular units 2nd sem (approved),Curricular units 2nd sem (enrolled),,
+Curricular units 2nd sem (approved),Curricular units 2nd sem (evaluations),,
+Curricular units 2nd sem (approved),Curricular units 2nd sem (approved),,
+Curricular units 2nd sem (grade),Application order,,
+Curricular units 2nd sem (grade),Previous qualification (grade),,
+Curricular units 2nd sem (grade),Admission grade,,
+Curricular units 2nd sem (grade),Age at enrollment,,
+Curricular units 2nd sem (grade),Curricular units 1st sem (credited),,
+Curricular units 2nd sem (grade),Curricular units 1st sem (enrolled),,
+Curricular units 2nd sem (grade),Curricular units 1st sem (evaluations),,
+Curricular units 2nd sem (grade),Curricular units 1st sem (approved),,
+Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,
+Curricular units 2nd sem (grade),Curricular units 1st sem (without evaluations),,
+Curricular units 2nd sem (grade),Curricular units 2nd sem (credited),,
+Curricular units 2nd sem (grade),Curricular units 2nd sem (enrolled),,
+Curricular units 2nd sem (grade),Curricular units 2nd sem (evaluations),,
+Curricular units 2nd sem (grade),Curricular units 2nd sem (approved),,
+Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),,
+Curricular units 2nd sem (without evaluations),Application order,,
+Curricular units 2nd sem (without evaluations),Previous qualification (grade),,
+Curricular units 2nd sem (without evaluations),Admission grade,,
+Curricular units 2nd sem (without evaluations),Age at enrollment,,
+Curricular units 2nd sem (without evaluations),Curricular units 1st sem (credited),,
+Curricular units 2nd sem (without evaluations),Curricular units 1st sem (enrolled),,
+Curricular units 2nd sem (without evaluations),Curricular units 1st sem (evaluations),,
+Curricular units 2nd sem (without evaluations),Curricular units 1st sem (approved),,
+Curricular units 2nd sem (without evaluations),Curricular units 1st sem (grade),,
+Curricular units 2nd sem (without evaluations),Curricular units 1st sem (without evaluations),,
+Curricular units 2nd sem (without evaluations),Curricular units 2nd sem (credited),,
+Curricular units 2nd sem (without evaluations),Curricular units 2nd sem (enrolled),,
+Curricular units 2nd sem (without evaluations),Curricular units 2nd sem (evaluations),,
+Curricular units 2nd sem (without evaluations),Curricular units 2nd sem (approved),,
+Curricular units 2nd sem (without evaluations),Curricular units 2nd sem (grade),,
+Curricular units 2nd sem (without evaluations),Curricular units 2nd sem (without evaluations),,
+Unemployment rate,Application order,,
+Unemployment rate,Previous qualification (grade),,
+Unemployment rate,Admission grade,,
+Unemployment rate,Age at enrollment,,
+Unemployment rate,Curricular units 1st sem (credited),,
+Unemployment rate,Curricular units 1st sem (enrolled),,
+Unemployment rate,Curricular units 1st sem (evaluations),,
+Unemployment rate,Curricular units 1st sem (approved),,
+Unemployment rate,Curricular units 1st sem (grade),,
+Unemployment rate,Curricular units 1st sem (without evaluations),,
+Unemployment rate,Curricular units 2nd sem (credited),,
+Unemployment rate,Curricular units 2nd sem (enrolled),,
+Unemployment rate,Curricular units 2nd sem (evaluations),,
+Unemployment rate,Curricular units 2nd sem (approved),,
+Unemployment rate,Curricular units 2nd sem (grade),,
+Unemployment rate,Curricular units 2nd sem (without evaluations),,
+Unemployment rate,Unemployment rate,,
+Inflation rate,Application order,,
+Inflation rate,Previous qualification (grade),,
+Inflation rate,Admission grade,,
+Inflation rate,Age at enrollment,,
+Inflation rate,Curricular units 1st sem (credited),,
+Inflation rate,Curricular units 1st sem (enrolled),,
+Inflation rate,Curricular units 1st sem (evaluations),,
+Inflation rate,Curricular units 1st sem (approved),,
+Inflation rate,Curricular units 1st sem (grade),,
+Inflation rate,Curricular units 1st sem (without evaluations),,
+Inflation rate,Curricular units 2nd sem (credited),,
+Inflation rate,Curricular units 2nd sem (enrolled),,
+Inflation rate,Curricular units 2nd sem (evaluations),,
+Inflation rate,Curricular units 2nd sem (approved),,
+Inflation rate,Curricular units 2nd sem (grade),,
+Inflation rate,Curricular units 2nd sem (without evaluations),,
+Inflation rate,Unemployment rate,,
+Inflation rate,Inflation rate,,
+GDP,Application order,,
+GDP,Previous qualification (grade),,
+GDP,Admission grade,,
+GDP,Age at enrollment,,
+GDP,Curricular units 1st sem (credited),,
+GDP,Curricular units 1st sem (enrolled),,
+GDP,Curricular units 1st sem (evaluations),,
+GDP,Curricular units 1st sem (approved),,
+GDP,Curricular units 1st sem (grade),,
+GDP,Curricular units 1st sem (without evaluations),,
+GDP,Curricular units 2nd sem (credited),,
+GDP,Curricular units 2nd sem (enrolled),,
+GDP,Curricular units 2nd sem (evaluations),,
+GDP,Curricular units 2nd sem (approved),,
+GDP,Curricular units 2nd sem (grade),,
+GDP,Curricular units 2nd sem (without evaluations),,
+GDP,Unemployment rate,,
+GDP,Inflation rate,,
+GDP,GDP,,

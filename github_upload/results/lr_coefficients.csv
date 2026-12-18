@@ -1,0 +1,103 @@
+,coefficient
+Father's occupation_infrequent_sklearn,-2.569880697318944
+Tuition fees up to date,-2.4575812954406744
+Curricular units 1st sem (approved),-2.077774465181227
+Mother's qualification_4,-1.4811947272795098
+Course_171,-1.2730909635470622
+Curricular units 1st sem (grade),-0.8215981089368523
+Course_9003,-0.6756829588450658
+Application mode_infrequent_sklearn,-0.6463630248279995
+Course_9238,-0.617827879077292
+Father's occupation_6,-0.5314260370854716
+Scholarship holder,-0.5229159528973432
+Application mode_44,-0.47944621339015875
+Application mode_43,-0.4635956587745053
+Course_8014,-0.4557567158030752
+Mother's occupation_9,-0.3977318479711536
+Mother's qualification_2,-0.39305736162214283
+Course_9147,-0.3818687731523153
+Mother's occupation_3,-0.3273471031808816
+Course_9119,-0.32508919303255146
+approval_rate_1st,-0.3225896109934227
+Course_9500,-0.30855256817150906
+Marital status_4,-0.27869873079310076
+Father's qualification_19,-0.2760510888193421
+Father's qualification_3,-0.2502593336580639
+Curricular units 1st sem (evaluations),-0.24931715692560316
+Mother's occupation_6,-0.24857581564402198
+Father's qualification_37,-0.24492741136755497
+Father's qualification_38,-0.2394990367984774
+Father's occupation_0,-0.20620623723992335
+Course_9085,-0.18911948050951444
+Mother's qualification_19,-0.18874196382334277
+Mother's occupation_1,-0.16895328653367744
+Application mode_1,-0.16428391604635129
+Course_9070,-0.14744128933185577
+Mother's occupation_4,-0.14717850161011026
+Father's qualification_1,-0.12579456761518093
+Curricular units 1st sem (without evaluations),-0.12056904066441745
+Mother's occupation_7,-0.1063235946735118
+Inflation rate,-0.07564084015844862
+Father's occupation_2,-0.07483466645611689
+Mother's qualification_3,-0.06915748645345937
+Previous qualification_39,-0.06629071593028926
+Admission grade,-0.03799715353416074
+Father's occupation_5,-0.025244452342298215
+Mother's occupation_2,-0.006773655601710551
+Course_9670,0.000446516920540507
+Mother's qualification_1,0.013384650491824943
+Previous qualification_1,0.024314154231502086
+Marital status_2,0.028438117731087953
+Mother's occupation_5,0.03203167246193077
+Nationality_infrequent_sklearn,0.051136638511879114
+International,0.051136638511879114
+Mother's qualification_38,0.08685151830568934
+Previous qualification_infrequent_sklearn,0.08840013927815474
+Application order,0.0932443077106506
+GDP,0.1001318989348529
+Previous qualification_19,0.11173679345946315
+Marital status_infrequent_sklearn,0.11856496868982322
+Father's qualification_infrequent_sklearn,0.12097860812064772
+Previous qualification (grade),0.12103610150976553
+Father's occupation_8,0.12121630653724721
+Application mode_17,0.17691627356342968
+Father's occupation_7,0.210019083683889
+Mother's occupation_90,0.22028416741677048
+Educational special needs,0.226183462606202
+Previous qualification_3,0.2267300249379283
+Father's occupation_3,0.2863723794231759
+Application mode_42,0.28691996585453267
+Course_infrequent_sklearn,0.2972491615894625
+Age at enrollment,0.3205574445898251
+Application mode_39,0.3212680575522271
+Nationality_1,0.33375375746487673
+Application mode_18,0.3388286929089464
+Course_9773,0.3494435414453298
+Mother's qualification_37,0.3502667509053035
+Displaced,0.36136531814515976
+Father's occupation_10,0.37377356685310836
+Course_9991,0.38897208588275833
+Father's occupation_1,0.39761551886949686
+Unemployment rate,0.4018373682035595
+Daytime/evening attendance,0.45167502589707725
+Application mode_51,0.47013519187951147
+Gender,0.49195934208041203
+Mother's qualification_infrequent_sklearn,0.4951995703162743
+Mother's occupation_infrequent_sklearn,0.5107849724235152
+Marital status_1,0.5165860403489472
+Father's occupation_9,0.5323544420476332
+Application mode_7,0.544511027257126
+Father's occupation_4,0.5784455816473467
+Curricular units 1st sem (credited),0.57919146202697
+Father's qualification_2,0.5848773394495994
+Course_9556,0.6131780624701472
+Course_9254,0.6170931829943123
+Debtor,0.7600664757471302
+Father's qualification_34,0.8155658866651382
+Curricular units 1st sem (enrolled),0.8740804572559137
+passed_any_1st,0.8815321760862554
+Mother's occupation_0,1.0246733888896087
+Course_9130,1.0934756049669374
+Father's occupation_90,1.2926856073576054
+Course_9853,1.39946206117752
+Mother's qualification_34,1.5713394451361171

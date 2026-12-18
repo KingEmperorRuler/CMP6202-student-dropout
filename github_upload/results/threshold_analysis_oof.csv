@@ -1,0 +1,11 @@
+model,threshold,precision,recall,f1,flagged_share
+Logistic Regression,0.3,0.612,0.886,0.724,0.465
+Logistic Regression,0.4,0.675,0.843,0.75,0.402
+Logistic Regression,0.5,0.739,0.803,0.769,0.349
+Logistic Regression,0.6,0.783,0.743,0.763,0.305
+Logistic Regression,0.503,0.739,0.801,0.769,0.348
+Random Forest,0.3,0.603,0.872,0.713,0.465
+Random Forest,0.4,0.671,0.827,0.741,0.396
+Random Forest,0.5,0.753,0.77,0.761,0.329
+Random Forest,0.6,0.83,0.682,0.749,0.264
+Random Forest,0.526,0.774,0.751,0.762,0.312

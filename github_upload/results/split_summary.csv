@@ -1,0 +1,4 @@
+,rows,dropout_share
+full,4424,0.3212
+train,3539,0.3213
+test,885,0.3209

@@ -1,0 +1,28 @@
+{
+  "python": "3.14.6",
+  "scikit-learn": "1.10.0",
+  "pandas": "3.1.2",
+  "numpy": "2.5.5",
+  "random_state": 42,
+  "chosen_thresholds": {
+    "Logistic Regression": 0.5026,
+    "Random Forest": 0.526
+  },
+  "use_engineered_features": {
+    "Logistic Regression": true,
+    "Random Forest": true
+  },
+  "best_params": {
+    "Logistic Regression": {
+      "C": "10",
+      "class_weight": "balanced"
+    },
+    "Random Forest": {
+      "class_weight": "balanced_subsample",
+      "max_depth": "None",
+      "max_features": "sqrt",
+      "min_samples_leaf": "5",
+      "n_estimators": "500"
+    }
+  }
+}

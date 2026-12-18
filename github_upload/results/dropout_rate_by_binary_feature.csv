@@ -1,0 +1,13 @@
+feature,value,dropout_rate,n
+Tuition fees up to date,No,0.867,414
+Tuition fees up to date,Yes,0.249,3125
+Debtor,No,0.281,3126
+Debtor,Yes,0.63,413
+Scholarship holder,No,0.386,2671
+Scholarship holder,Yes,0.121,868
+Gender,Female,0.253,2304
+Gender,Male,0.449,1235
+Displaced,No,0.378,1613
+Displaced,Yes,0.274,1926
+Daytime/evening attendance,Evening,0.425,386
+Daytime/evening attendance,Daytime,0.309,3153

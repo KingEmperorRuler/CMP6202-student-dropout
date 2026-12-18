@@ -1,0 +1,6 @@
+model,threshold,accuracy,precision,recall,f1,roc_auc,TP,FN,FP,TN
+Dummy (most frequent),0.5,0.679,0.0,0.0,0.0,0.5,0,284,0,601
+Logistic Regression,0.5,0.854,0.746,0.827,0.785,0.914,235,49,80,521
+Logistic Regression,0.503,0.853,0.745,0.824,0.783,0.914,234,50,80,521
+Random Forest,0.5,0.859,0.769,0.799,0.784,0.912,227,57,68,533
+Random Forest,0.526,0.864,0.789,0.789,0.789,0.912,224,60,60,541

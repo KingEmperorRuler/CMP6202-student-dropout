@@ -1,0 +1,20 @@
+feature,n_outliers_IQR,share
+Curricular units 2nd sem (grade),710,0.201
+Curricular units 1st sem (grade),592,0.167
+Curricular units 1st sem (credited),467,0.132
+Application order,428,0.121
+Curricular units 2nd sem (credited),422,0.119
+Age at enrollment,340,0.096
+Curricular units 1st sem (enrolled),329,0.093
+Curricular units 2nd sem (enrolled),284,0.08
+Curricular units 1st sem (without evaluations),235,0.066
+Curricular units 2nd sem (without evaluations),215,0.061
+Curricular units 1st sem (approved),134,0.038
+Previous qualification (grade),132,0.037
+Curricular units 1st sem (evaluations),123,0.035
+Admission grade,109,0.031
+Curricular units 2nd sem (evaluations),88,0.025
+Curricular units 2nd sem (approved),35,0.01
+Unemployment rate,0,0.0
+Inflation rate,0,0.0
+GDP,0,0.0
